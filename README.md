@@ -22,19 +22,27 @@ This project implements a smart glasses prototype designed to identify drowsines
 
 Documentation showing the smart glasses being worn during the project demonstration.
 
-![Smart Glasses in Use](glasses-in-use.jpg)
+<p align="center">
+  <img src="glasses-in-use1.jpg" alt="Smart Glasses in Use" width="450">
+</p>
 
 ### 2. Smart Glasses Hardware
 
 A closer look at the physical design of the smart glasses prototype.
 
-![Smart Glasses Hardware](smart-glasses.jpg)
+<p align="center">
+  <img src="smart-glasses.jpg" alt="Smart Glasses Hardware" width="450">
+</p>
 
 ### 3. Demonstration Video
 
 Watch the demonstration of the smart glasses while being used.
 
-[▶ Watch Project Demonstration Video](glasses-demo.mp4)
+<p align="center">
+  <a href="glasses-demo.mp4">
+    ▶ Watch Project Demonstration Video
+  </a>
+</p>
 
 ## Technologies and Components
 
@@ -43,6 +51,13 @@ Watch the demonstration of the smart glasses while being used.
 - Embedded Systems
 - Head Tilt Detection
 
+## System Features
+
+- Infrared sensor-based detection.
+- Head tilt detection.
+- Smart glasses prototype implementation.
+- Embedded system-based driver safety solution.
+
 ## Repository Contents
 
 | File | Description |
@@ -50,16 +65,9 @@ Watch the demonstration of the smart glasses while being used.
 | `Source_Code_SISTAN.ino` | Arduino source code for the system |
 | `Laporan Akhir_020.pdf` | Final project report |
 | `File Presentasi_020.pdf` | Project presentation |
-| `glasses-in-use.jpg` | Smart glasses demonstration photo |
+| `glasses-in-use1.jpg` | Smart glasses demonstration photo |
 | `smart-glasses.jpg` | Smart glasses hardware photo |
 | `glasses-demo.mp4` | Smart glasses demonstration video |
-
-## System Features
-
-- Infrared sensor-based detection.
-- Head tilt detection.
-- Smart glasses prototype implementation.
-- Embedded system-based driver safety solution.
 
 ## Author
 
